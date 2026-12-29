@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: three clusters of spheres inside rings, with a few outliers around them" width="100%" />
+  <img src="assets/cover.png" alt="Map-like scatter of points with three centers, their radius and the points treated as outliers in red" width="100%" />
 </p>
 
 # MapReduce k-centers with outliers
